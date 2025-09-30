@@ -1,0 +1,22 @@
+{
+  "name": "myangcli",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "myangcli": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.1",
+    "download-git-repo": "^3.0.2",
+    "inquirer": "^12.9.6",
+    "ora": "^5.4.1"
+  }
+}
